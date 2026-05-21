@@ -1,0 +1,12 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+.idea/
+.vscode/
+*.log
+artifacts/*.keras
+artifacts/*.joblib
+artifacts/*.json
+!artifacts/.gitkeep
